@@ -9,7 +9,7 @@ The prototype demonstrates user registration, mutual authentication, and session
 - **Researcher:** Aftab Raza
 - **Programme:** M.Tech in Cybersecurity
 - **Institution:** National Institute of Technology Patna
-- **Supervisor:** [Supervisor Name]
+
 
 ## Overview
 
