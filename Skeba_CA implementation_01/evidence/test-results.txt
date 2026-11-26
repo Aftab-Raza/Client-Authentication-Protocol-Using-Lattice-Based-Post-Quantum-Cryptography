@@ -1,0 +1,41 @@
+test_init_registration_login_wrong_password_and_revocation (test_cli.SeparateProcessTests.test_init_registration_login_wrong_password_and_revocation) ... ok
+test_all_100_official_lightsaber_decapsulation_vectors (test_skeba.PrimitiveTests.test_all_100_official_lightsaber_decapsulation_vectors) ... ok
+test_hkdf_rfc5869_case_1 (test_skeba.PrimitiveTests.test_hkdf_rfc5869_case_1) ... ok
+test_hmac_rfc4231_case_1 (test_skeba.PrimitiveTests.test_hmac_rfc4231_case_1) ... ok
+test_malformed_kem_input_rejected_before_native_call (test_skeba.PrimitiveTests.test_malformed_kem_input_rejected_before_native_call) ... ok
+test_modified_ciphertext_returns_fallback_key (test_skeba.PrimitiveTests.test_modified_ciphertext_returns_fallback_key) ... ok
+test_real_kem_roundtrips_and_randomness (test_skeba.PrimitiveTests.test_real_kem_roundtrips_and_randomness) ... ok
+test_ciphertext_tampering_rejected (test_skeba.ProtocolTests.test_ciphertext_tampering_rejected) ... ok
+test_client_nonce_tampering_rejected (test_skeba.ProtocolTests.test_client_nonce_tampering_rejected) ... ok
+test_client_tag_tampering_rejected (test_skeba.ProtocolTests.test_client_tag_tampering_rejected) ... ok
+test_cross_session_proof_swap_rejected (test_skeba.ProtocolTests.test_cross_session_proof_swap_rejected) ... ok
+test_cross_user_identity_substitution_rejected (test_skeba.ProtocolTests.test_cross_user_identity_substitution_rejected) ... ok
+test_duplicate_registration_and_card_overwrite_rejected (test_skeba.ProtocolTests.test_duplicate_registration_and_card_overwrite_rejected) ... ok
+test_expiry_rejected_without_sleep (test_skeba.ProtocolTests.test_expiry_rejected_without_sleep) ... ok
+test_fresh_sessions_have_distinct_keys (test_skeba.ProtocolTests.test_fresh_sessions_have_distinct_keys) ... ok
+test_honest_mutual_authentication_exact_key_equality (test_skeba.ProtocolTests.test_honest_mutual_authentication_exact_key_equality) ... ok
+test_kem_only_hmac_is_not_sufficient (test_skeba.ProtocolTests.test_kem_only_hmac_is_not_sufficient) ... ok
+test_known_identity_public_encapsulation_does_not_authenticate (test_skeba.ProtocolTests.test_known_identity_public_encapsulation_does_not_authenticate) ... ok
+test_lost_m4_does_not_make_client_accept (test_skeba.ProtocolTests.test_lost_m4_does_not_make_client_accept) ... ok
+test_m4_replayed_to_different_client_rejected (test_skeba.ProtocolTests.test_m4_replayed_to_different_client_rejected) ... ok
+test_network_client_rejects_modified_m4 (test_skeba.ProtocolTests.test_network_client_rejects_modified_m4) ... ok
+test_network_honest_and_wrong_password (test_skeba.ProtocolTests.test_network_honest_and_wrong_password) ... ok
+test_network_replay_and_parser_rejection (test_skeba.ProtocolTests.test_network_replay_and_parser_rejection) ... ok
+test_old_transcript_with_new_challenge_rejected (test_skeba.ProtocolTests.test_old_transcript_with_new_challenge_rejected) ... ok
+test_out_of_order_and_malformed_messages_rejected (test_skeba.ProtocolTests.test_out_of_order_and_malformed_messages_rejected) ... ok
+test_parallel_network_sessions (test_skeba.ProtocolTests.test_parallel_network_sessions) ... ok
+test_parser_rejects_duplicate_oversized_and_truncated_frames (test_skeba.ProtocolTests.test_parser_rejects_duplicate_oversized_and_truncated_frames) ... ok
+test_reflection_of_user_tag_as_server_tag_rejected (test_skeba.ProtocolTests.test_reflection_of_user_tag_as_server_tag_rejected) ... ok
+test_registration_does_not_store_plaintext_password_or_xi_on_card (test_skeba.ProtocolTests.test_registration_does_not_store_plaintext_password_or_xi_on_card) ... ok
+test_replay_after_acceptance_rejected (test_skeba.ProtocolTests.test_replay_after_acceptance_rejected) ... ok
+test_retry_after_failed_proof_rejected (test_skeba.ProtocolTests.test_retry_after_failed_proof_rejected) ... ok
+test_revocation_during_handshake_rejected (test_skeba.ProtocolTests.test_revocation_during_handshake_rejected) ... ok
+test_server_nonce_tampering_rejected (test_skeba.ProtocolTests.test_server_nonce_tampering_rejected) ... ok
+test_server_tag_tampering_rejected_no_client_key (test_skeba.ProtocolTests.test_server_tag_tampering_rejected_no_client_key) ... ok
+test_unknown_and_disabled_account_rejected (test_skeba.ProtocolTests.test_unknown_and_disabled_account_rejected) ... ok
+test_wrong_password_rejected_no_server_key (test_skeba.ProtocolTests.test_wrong_password_rejected_no_server_key) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 21.070s
+
+OK

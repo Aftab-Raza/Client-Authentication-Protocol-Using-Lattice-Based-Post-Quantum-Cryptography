@@ -1,0 +1,28 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "compiler": "gcc.EXE (i686-win32-dwarf-rev0, Built by MinGW-W64 project) 8.1.0",
+  "command": [
+    "C:\\mingw32\\bin\\gcc.EXE",
+    "-O2",
+    "-std=c99",
+    "-fwrapv",
+    "-I",
+    "C:\\Users\\aftab\\Documents\\Codex\\2026-09-24\\ec\\outputs\\skeba-ca\\vendor\\saber",
+    "C:\\Users\\aftab\\Documents\\Codex\\2026-09-24\\ec\\outputs\\skeba-ca\\native\\kem_cli.c",
+    "C:\\Users\\aftab\\Documents\\Codex\\2026-09-24\\ec\\outputs\\skeba-ca\\vendor\\saber\\pack_unpack.c",
+    "C:\\Users\\aftab\\Documents\\Codex\\2026-09-24\\ec\\outputs\\skeba-ca\\vendor\\saber\\poly.c",
+    "C:\\Users\\aftab\\Documents\\Codex\\2026-09-24\\ec\\outputs\\skeba-ca\\vendor\\saber\\fips202.c",
+    "C:\\Users\\aftab\\Documents\\Codex\\2026-09-24\\ec\\outputs\\skeba-ca\\vendor\\saber\\verify.c",
+    "C:\\Users\\aftab\\Documents\\Codex\\2026-09-24\\ec\\outputs\\skeba-ca\\vendor\\saber\\cbd.c",
+    "C:\\Users\\aftab\\Documents\\Codex\\2026-09-24\\ec\\outputs\\skeba-ca\\vendor\\saber\\SABER_indcpa.c",
+    "C:\\Users\\aftab\\Documents\\Codex\\2026-09-24\\ec\\outputs\\skeba-ca\\vendor\\saber\\kem.c",
+    "-o",
+    "C:\\Users\\aftab\\Documents\\Codex\\2026-09-24\\ec\\outputs\\skeba-ca\\native\\lightsaber.exe",
+    "-static",
+    "-lbcrypt"
+  ],
+  "binary_sha256": "3599b8e520c16fb9816ec8783c4f4d20ed7608f02d1859dd148ea5a789294a74",
+  "source_commit": "f7f39e4db2f3e22a21e1dd635e0601caae2b4510",
+  "algorithm": "LightSaber",
+  "rng": "OS CSPRNG (upstream rng.c excluded)"
+}

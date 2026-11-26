@@ -1,0 +1,161 @@
+{
+  "profile": "SKEBA-CA-demo-v1",
+  "created_utc": "2026-09-28T07:25:18.991709+00:00",
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "native_sha256": "3599b8e520c16fb9816ec8783c4f4d20ed7608f02d1859dd148ea5a789294a74",
+  "passed": true,
+  "elapsed_seconds_including_pauses": 2.387,
+  "cases": [
+    {
+      "name": "registration",
+      "passed": true,
+      "explanation": "Provisioned independent server and card records"
+    },
+    {
+      "name": "mutual_authentication",
+      "passed": true,
+      "explanation": "Both independently derived the same key fingerprint; raw keys were not logged"
+    },
+    {
+      "name": "wrong_password",
+      "passed": true,
+      "explanation": "Server rejected the client; no authenticated session was established"
+    },
+    {
+      "name": "kem_only_control",
+      "passed": true,
+      "explanation": "Attacker and server can share K. This is not evidence of registered identity"
+    },
+    {
+      "name": "public_key_impersonation",
+      "passed": true,
+      "explanation": "A proof using a guessed x_i was rejected"
+    },
+    {
+      "name": "hmac_using_k_only",
+      "passed": true,
+      "explanation": "A proof derived only from the attacker-known K was rejected"
+    },
+    {
+      "name": "modified_ciphertext",
+      "passed": true,
+      "explanation": "Modified ciphertext was rejected"
+    },
+    {
+      "name": "modified_client_tag",
+      "passed": true,
+      "explanation": "Modified client HMAC was rejected"
+    },
+    {
+      "name": "transcript_replay",
+      "passed": true,
+      "explanation": "Fresh server challenge invalidated the old proof"
+    },
+    {
+      "name": "modified_server_proof",
+      "passed": true,
+      "explanation": "Client rejected the server proof and did not release its session key"
+    },
+    {
+      "name": "disabled_account",
+      "passed": true,
+      "explanation": "Disabled account was rejected before encapsulation"
+    }
+  ],
+  "honest_public_transcript": {
+    "M1": {
+      "type": "M1",
+      "pid": "14a88345f19609bb70b1d4abb16268ca",
+      "nu": "2e78e15c208a8c68a36622003dca34856b8afba50c706049a10036fdfcf1fd93"
+    },
+    "M2": {
+      "type": "M2",
+      "ns": "e9bbce42375daa066d7cc3bb53ae024d88058d5f17aa7eada28933227cdd3773"
+    },
+    "M3": {
+      "type": "M3",
+      "ct": "87fe2da051afe07e111aba3361af31b6e742974e220f7350048157719dea19ab56ba2877eca67b753221e5943e265a76b0eb923461b704b9e7d0dea57048b699d411bbaecb182dc59ceb169c10e6d6ad103f3583e7eab505869f2323538c707f23d391983e313a61ab8fc4dcbe6f75a380398c3c1da60507102e10e27b442f3f4f2c34d94bd051868218c83d00054c7d21da06c09577a9331b55c142b980f0c03fde2ed1c12e2b26fe048a14eb135dea93dd8340ee6b74f49e7ed2102844f19304909560bec1a1d3aea687ca8b2496599d845f8d39b74c30017f03af640574d8152f9f24b1e1aa6d27ede9d790717c517752b15e12a9a4e3b976f64f6fad59a61741223698db813b3d6f91057e2f503ae57e1800f11fefd4fdd7e6d2fe58cbd3bc3d369482019b27f34872d3aa13fcd36e47eb8de2f9bd1dc43124b292c28081180bcfafaef4ed04d899c2059ce765f4333bc727d6fa90b52e45df964eaf48c52ca94aa0344e6f5c60bb0d460042fd0b9c7c83152ca93e787ce5c50d05ca66da5c6cb7987d86cc1e14547ff741c87453349eac11bbfe7cbb5503fc01711147d2d56b5ebdd4a9878d21be73c206efbe540bfde3689ad6c843c8dbccf00c3c317e4a14b6887818ad04e8bb37cdd2d04abbf80a971f19488b8c7742aae2aa6b798e579026832adec60231787c29f2dd6c144d9021dd39af8c0cd6e99ed7b5e15eb7c83eb4b25323a2874ae40ced43bd190dec1bd5411fab101f80c0158fcc400a0aaa8535b378b33e4d1647c8870576e2254e18146b7e6edceadf81e7cc692cbf8f4fe56f51ab8d5d0e436e951a0fd4a274e68f87579f1bc356b553061b47478bbd26280ab6c29ae42769502c819256e33aedf93498cb515ae7a220e00360209fb7a38f9a0f43dcb5cad2e7a8620970f4723c8e4e9bd5789d6c37bbc862769cc5f4e99aef6494bf8439c58bb395b257cffc05838db0fec7ad39e107a310038ed905765a1c2634dc9ee21babde776f10a41bdea92a0d2325f139d87b77c950b0f236",
+      "au": "ef2685e55cc493276115958d57a2bf5ec8fb761f367991d0de3bd5988a86b752"
+    },
+    "M4": {
+      "type": "M4",
+      "as": "fdf0580e94de34b766030c683a218dcd7ee2fd8f0081e1072b96dfe5d7aac533"
+    }
+  },
+  "client_key_fingerprint": "e3ea7dc0d942ad5a2700e35a",
+  "server_key_fingerprint": "e3ea7dc0d942ad5a2700e35a",
+  "server_events": [
+    {
+      "event": "challenge_sent",
+      "pid": "14a88345f19609bb70b1d4abb16268ca"
+    },
+    {
+      "event": "server_accepted",
+      "pid": "14a88345f19609bb70b1d4abb16268ca",
+      "key_fingerprint": "e3ea7dc0d942ad5a2700e35a"
+    },
+    {
+      "event": "challenge_sent",
+      "pid": "14a88345f19609bb70b1d4abb16268ca"
+    },
+    {
+      "event": "server_rejected",
+      "reason": "Client proof failed"
+    },
+    {
+      "event": "challenge_sent",
+      "pid": "14a88345f19609bb70b1d4abb16268ca"
+    },
+    {
+      "event": "server_rejected",
+      "reason": "Client proof failed"
+    },
+    {
+      "event": "challenge_sent",
+      "pid": "14a88345f19609bb70b1d4abb16268ca"
+    },
+    {
+      "event": "server_rejected",
+      "reason": "Client proof failed"
+    },
+    {
+      "event": "challenge_sent",
+      "pid": "14a88345f19609bb70b1d4abb16268ca"
+    },
+    {
+      "event": "server_rejected",
+      "reason": "Client proof failed"
+    },
+    {
+      "event": "challenge_sent",
+      "pid": "14a88345f19609bb70b1d4abb16268ca"
+    },
+    {
+      "event": "server_rejected",
+      "reason": "Client proof failed"
+    },
+    {
+      "event": "challenge_sent",
+      "pid": "14a88345f19609bb70b1d4abb16268ca"
+    },
+    {
+      "event": "server_rejected",
+      "reason": "Client proof failed"
+    },
+    {
+      "event": "challenge_sent",
+      "pid": "14a88345f19609bb70b1d4abb16268ca"
+    },
+    {
+      "event": "server_accepted",
+      "pid": "14a88345f19609bb70b1d4abb16268ca",
+      "key_fingerprint": "30c6d2608a9631c7b6b511cc"
+    },
+    {
+      "event": "server_rejected",
+      "reason": "Unknown or inactive account"
+    }
+  ],
+  "scope": "Executable evidence for tested scenarios; not a general security or post-quantum proof"
+}
